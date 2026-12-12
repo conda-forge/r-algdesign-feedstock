@@ -3,7 +3,7 @@
 
 package:
   name: r-algdesign
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: AlgDesign_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: 692dc7a02a6c5eb2421a7398488e9fb8700174187bda37ff820548654d0b7625
 
 build:
-  number: 1
+  number: 2
   skip: true  # [win32]
   rpaths:
     - lib/R/lib/
